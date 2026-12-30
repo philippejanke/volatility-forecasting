@@ -1,0 +1,337 @@
+industries,period,score,group,effect,gain,se
+5,1990-1999,qlike,industries,"market data, linear",0.00365,0.00165
+5,1990-1999,qlike,industries,"market data, network",0.00416,0.00241
+5,1990-1999,qlike,industries,"hidden layer, own history",0.00107,0.00226
+5,1990-1999,qlike,industries,"hidden layer, with market data",0.00158,0.00309
+5,1990-1999,qlike,industries,interaction,0.00051,0.00167
+5,1990-1999,qlike,industries,linear with market vs network without,0.00258,0.00222
+5,1990-1999,qlike,long_only,"market data, linear",0.00343,0.00137
+5,1990-1999,qlike,long_only,"market data, network",0.00512,0.00232
+5,1990-1999,qlike,long_only,"hidden layer, own history",0.00115,0.00268
+5,1990-1999,qlike,long_only,"hidden layer, with market data",0.00284,0.00361
+5,1990-1999,qlike,long_only,interaction,0.00169,0.00183
+5,1990-1999,qlike,long_only,linear with market vs network without,0.00227,0.00263
+5,1990-1999,qlike,long_short,"market data, linear",-0.00066,0.00147
+5,1990-1999,qlike,long_short,"market data, network",-0.00059,0.00219
+5,1990-1999,qlike,long_short,"hidden layer, own history",0.00207,0.00164
+5,1990-1999,qlike,long_short,"hidden layer, with market data",0.00213,0.00249
+5,1990-1999,qlike,long_short,interaction,0.00006,0.00159
+5,1990-1999,qlike,long_short,linear with market vs network without,-0.00273,0.00197
+5,1990-1999,qlike,dollar_neutral,"market data, linear",-0.01043,0.00227
+5,1990-1999,qlike,dollar_neutral,"market data, network",-0.01073,0.00303
+5,1990-1999,qlike,dollar_neutral,"hidden layer, own history",0.00431,0.00191
+5,1990-1999,qlike,dollar_neutral,"hidden layer, with market data",0.00401,0.00295
+5,1990-1999,qlike,dollar_neutral,interaction,-0.00030,0.00243
+5,1990-1999,qlike,dollar_neutral,linear with market vs network without,-0.01474,0.00339
+5,1990-1999,fz0,long_only,"market data, linear",0.00742,0.00263
+5,1990-1999,fz0,long_only,"market data, network",0.01027,0.00467
+5,1990-1999,fz0,long_only,"hidden layer, own history",0.00596,0.00405
+5,1990-1999,fz0,long_only,"hidden layer, with market data",0.00881,0.00663
+5,1990-1999,fz0,long_only,interaction,0.00285,0.00395
+5,1990-1999,fz0,long_only,linear with market vs network without,0.00146,0.00439
+5,1990-1999,fz0,long_short,"market data, linear",-0.00046,0.00168
+5,1990-1999,fz0,long_short,"market data, network",-0.00117,0.00238
+5,1990-1999,fz0,long_short,"hidden layer, own history",0.00210,0.00164
+5,1990-1999,fz0,long_short,"hidden layer, with market data",0.00139,0.00258
+5,1990-1999,fz0,long_short,interaction,-0.00071,0.00169
+5,1990-1999,fz0,long_short,linear with market vs network without,-0.00256,0.00216
+5,1990-1999,fz0,dollar_neutral,"market data, linear",-0.01133,0.00267
+5,1990-1999,fz0,dollar_neutral,"market data, network",-0.01164,0.00312
+5,1990-1999,fz0,dollar_neutral,"hidden layer, own history",0.00491,0.00203
+5,1990-1999,fz0,dollar_neutral,"hidden layer, with market data",0.00459,0.00323
+5,1990-1999,fz0,dollar_neutral,interaction,-0.00032,0.00246
+5,1990-1999,fz0,dollar_neutral,linear with market vs network without,-0.01623,0.00374
+5,2000-2026,qlike,industries,"market data, linear",0.00772,0.00157
+5,2000-2026,qlike,industries,"market data, network",0.00818,0.00186
+5,2000-2026,qlike,industries,"hidden layer, own history",0.00772,0.00238
+5,2000-2026,qlike,industries,"hidden layer, with market data",0.00818,0.00323
+5,2000-2026,qlike,industries,interaction,0.00046,0.00147
+5,2000-2026,qlike,industries,linear with market vs network without,0.00000,0.00254
+5,2000-2026,qlike,long_only,"market data, linear",0.00581,0.00157
+5,2000-2026,qlike,long_only,"market data, network",0.00582,0.00205
+5,2000-2026,qlike,long_only,"hidden layer, own history",0.00880,0.00267
+5,2000-2026,qlike,long_only,"hidden layer, with market data",0.00880,0.00377
+5,2000-2026,qlike,long_only,interaction,0.00001,0.00182
+5,2000-2026,qlike,long_only,linear with market vs network without,-0.00299,0.00264
+5,2000-2026,qlike,long_short,"market data, linear",0.00175,0.00110
+5,2000-2026,qlike,long_short,"market data, network",0.00153,0.00146
+5,2000-2026,qlike,long_short,"hidden layer, own history",0.00545,0.00187
+5,2000-2026,qlike,long_short,"hidden layer, with market data",0.00523,0.00251
+5,2000-2026,qlike,long_short,interaction,-0.00022,0.00118
+5,2000-2026,qlike,long_short,linear with market vs network without,-0.00370,0.00194
+5,2000-2026,qlike,dollar_neutral,"market data, linear",-0.00537,0.00124
+5,2000-2026,qlike,dollar_neutral,"market data, network",-0.00647,0.00139
+5,2000-2026,qlike,dollar_neutral,"hidden layer, own history",-0.00068,0.00171
+5,2000-2026,qlike,dollar_neutral,"hidden layer, with market data",-0.00178,0.00245
+5,2000-2026,qlike,dollar_neutral,interaction,-0.00110,0.00126
+5,2000-2026,qlike,dollar_neutral,linear with market vs network without,-0.00469,0.00212
+5,2000-2026,fz0,long_only,"market data, linear",0.00224,0.00327
+5,2000-2026,fz0,long_only,"market data, network",0.00174,0.00396
+5,2000-2026,fz0,long_only,"hidden layer, own history",0.00188,0.00511
+5,2000-2026,fz0,long_only,"hidden layer, with market data",0.00138,0.00746
+5,2000-2026,fz0,long_only,interaction,-0.00050,0.00383
+5,2000-2026,fz0,long_only,linear with market vs network without,0.00036,0.00528
+5,2000-2026,fz0,long_short,"market data, linear",0.00081,0.00137
+5,2000-2026,fz0,long_short,"market data, network",0.00011,0.00163
+5,2000-2026,fz0,long_short,"hidden layer, own history",0.00405,0.00209
+5,2000-2026,fz0,long_short,"hidden layer, with market data",0.00335,0.00279
+5,2000-2026,fz0,long_short,interaction,-0.00070,0.00139
+5,2000-2026,fz0,long_short,linear with market vs network without,-0.00323,0.00227
+5,2000-2026,fz0,dollar_neutral,"market data, linear",-0.00599,0.00145
+5,2000-2026,fz0,dollar_neutral,"market data, network",-0.00716,0.00169
+5,2000-2026,fz0,dollar_neutral,"hidden layer, own history",-0.00041,0.00187
+5,2000-2026,fz0,dollar_neutral,"hidden layer, with market data",-0.00158,0.00282
+5,2000-2026,fz0,dollar_neutral,interaction,-0.00117,0.00152
+5,2000-2026,fz0,dollar_neutral,linear with market vs network without,-0.00558,0.00242
+12,1990-1999,qlike,industries,"market data, linear",0.00620,0.00254
+12,1990-1999,qlike,industries,"market data, network",0.00530,0.00252
+12,1990-1999,qlike,industries,"hidden layer, own history",0.00250,0.00196
+12,1990-1999,qlike,industries,"hidden layer, with market data",0.00160,0.00239
+12,1990-1999,qlike,industries,interaction,-0.00091,0.00169
+12,1990-1999,qlike,industries,linear with market vs network without,0.00370,0.00238
+12,1990-1999,qlike,long_only,"market data, linear",0.00854,0.00287
+12,1990-1999,qlike,long_only,"market data, network",0.00407,0.00284
+12,1990-1999,qlike,long_only,"hidden layer, own history",0.00329,0.00263
+12,1990-1999,qlike,long_only,"hidden layer, with market data",-0.00118,0.00308
+12,1990-1999,qlike,long_only,interaction,-0.00447,0.00223
+12,1990-1999,qlike,long_only,linear with market vs network without,0.00525,0.00265
+12,1990-1999,qlike,long_short,"market data, linear",0.00136,0.00170
+12,1990-1999,qlike,long_short,"market data, network",0.00144,0.00175
+12,1990-1999,qlike,long_short,"hidden layer, own history",0.00261,0.00148
+12,1990-1999,qlike,long_short,"hidden layer, with market data",0.00269,0.00201
+12,1990-1999,qlike,long_short,interaction,0.00008,0.00148
+12,1990-1999,qlike,long_short,linear with market vs network without,-0.00125,0.00186
+12,1990-1999,qlike,dollar_neutral,"market data, linear",-0.00493,0.00157
+12,1990-1999,qlike,dollar_neutral,"market data, network",-0.00157,0.00191
+12,1990-1999,qlike,dollar_neutral,"hidden layer, own history",0.00276,0.00130
+12,1990-1999,qlike,dollar_neutral,"hidden layer, with market data",0.00612,0.00250
+12,1990-1999,qlike,dollar_neutral,interaction,0.00336,0.00182
+12,1990-1999,qlike,dollar_neutral,linear with market vs network without,-0.00770,0.00227
+12,1990-1999,fz0,long_only,"market data, linear",0.01303,0.00417
+12,1990-1999,fz0,long_only,"market data, network",0.00812,0.00562
+12,1990-1999,fz0,long_only,"hidden layer, own history",0.00777,0.00391
+12,1990-1999,fz0,long_only,"hidden layer, with market data",0.00286,0.00592
+12,1990-1999,fz0,long_only,interaction,-0.00491,0.00433
+12,1990-1999,fz0,long_only,linear with market vs network without,0.00526,0.00434
+12,1990-1999,fz0,long_short,"market data, linear",0.00081,0.00170
+12,1990-1999,fz0,long_short,"market data, network",0.00004,0.00182
+12,1990-1999,fz0,long_short,"hidden layer, own history",0.00257,0.00156
+12,1990-1999,fz0,long_short,"hidden layer, with market data",0.00179,0.00215
+12,1990-1999,fz0,long_short,interaction,-0.00078,0.00160
+12,1990-1999,fz0,long_short,linear with market vs network without,-0.00175,0.00201
+12,1990-1999,fz0,dollar_neutral,"market data, linear",-0.00530,0.00184
+12,1990-1999,fz0,dollar_neutral,"market data, network",-0.00236,0.00227
+12,1990-1999,fz0,dollar_neutral,"hidden layer, own history",0.00206,0.00156
+12,1990-1999,fz0,dollar_neutral,"hidden layer, with market data",0.00500,0.00291
+12,1990-1999,fz0,dollar_neutral,interaction,0.00294,0.00210
+12,1990-1999,fz0,dollar_neutral,linear with market vs network without,-0.00736,0.00262
+12,2000-2026,qlike,industries,"market data, linear",0.00919,0.00195
+12,2000-2026,qlike,industries,"market data, network",0.01301,0.00213
+12,2000-2026,qlike,industries,"hidden layer, own history",0.00497,0.00216
+12,2000-2026,qlike,industries,"hidden layer, with market data",0.00879,0.00269
+12,2000-2026,qlike,industries,interaction,0.00382,0.00157
+12,2000-2026,qlike,industries,linear with market vs network without,0.00422,0.00233
+12,2000-2026,qlike,long_only,"market data, linear",0.00970,0.00229
+12,2000-2026,qlike,long_only,"market data, network",0.01024,0.00265
+12,2000-2026,qlike,long_only,"hidden layer, own history",0.00638,0.00251
+12,2000-2026,qlike,long_only,"hidden layer, with market data",0.00691,0.00354
+12,2000-2026,qlike,long_only,interaction,0.00053,0.00225
+12,2000-2026,qlike,long_only,linear with market vs network without,0.00332,0.00252
+12,2000-2026,qlike,long_short,"market data, linear",0.00130,0.00136
+12,2000-2026,qlike,long_short,"market data, network",0.00457,0.00161
+12,2000-2026,qlike,long_short,"hidden layer, own history",0.00368,0.00155
+12,2000-2026,qlike,long_short,"hidden layer, with market data",0.00696,0.00198
+12,2000-2026,qlike,long_short,interaction,0.00327,0.00132
+12,2000-2026,qlike,long_short,linear with market vs network without,-0.00238,0.00162
+12,2000-2026,qlike,dollar_neutral,"market data, linear",-0.00747,0.00158
+12,2000-2026,qlike,dollar_neutral,"market data, network",-0.00270,0.00169
+12,2000-2026,qlike,dollar_neutral,"hidden layer, own history",0.00126,0.00140
+12,2000-2026,qlike,dollar_neutral,"hidden layer, with market data",0.00602,0.00181
+12,2000-2026,qlike,dollar_neutral,interaction,0.00477,0.00145
+12,2000-2026,qlike,dollar_neutral,linear with market vs network without,-0.00873,0.00179
+12,2000-2026,fz0,long_only,"market data, linear",0.00619,0.00483
+12,2000-2026,fz0,long_only,"market data, network",0.00803,0.00557
+12,2000-2026,fz0,long_only,"hidden layer, own history",0.00195,0.00492
+12,2000-2026,fz0,long_only,"hidden layer, with market data",0.00379,0.00701
+12,2000-2026,fz0,long_only,interaction,0.00184,0.00445
+12,2000-2026,fz0,long_only,linear with market vs network without,0.00424,0.00513
+12,2000-2026,fz0,long_short,"market data, linear",0.00128,0.00147
+12,2000-2026,fz0,long_short,"market data, network",0.00346,0.00177
+12,2000-2026,fz0,long_short,"hidden layer, own history",0.00328,0.00173
+12,2000-2026,fz0,long_short,"hidden layer, with market data",0.00546,0.00218
+12,2000-2026,fz0,long_short,interaction,0.00219,0.00141
+12,2000-2026,fz0,long_short,linear with market vs network without,-0.00200,0.00176
+12,2000-2026,fz0,dollar_neutral,"market data, linear",-0.00631,0.00157
+12,2000-2026,fz0,dollar_neutral,"market data, network",-0.00184,0.00189
+12,2000-2026,fz0,dollar_neutral,"hidden layer, own history",0.00156,0.00143
+12,2000-2026,fz0,dollar_neutral,"hidden layer, with market data",0.00603,0.00197
+12,2000-2026,fz0,dollar_neutral,interaction,0.00447,0.00156
+12,2000-2026,fz0,dollar_neutral,linear with market vs network without,-0.00787,0.00189
+30,1990-1999,qlike,industries,"market data, linear",0.01038,0.00346
+30,1990-1999,qlike,industries,"market data, network",0.01087,0.00348
+30,1990-1999,qlike,industries,"hidden layer, own history",0.00236,0.00141
+30,1990-1999,qlike,industries,"hidden layer, with market data",0.00285,0.00183
+30,1990-1999,qlike,industries,interaction,0.00049,0.00136
+30,1990-1999,qlike,industries,linear with market vs network without,0.00802,0.00342
+30,1990-1999,qlike,long_only,"market data, linear",0.01338,0.00473
+30,1990-1999,qlike,long_only,"market data, network",0.00958,0.00463
+30,1990-1999,qlike,long_only,"hidden layer, own history",0.00479,0.00242
+30,1990-1999,qlike,long_only,"hidden layer, with market data",0.00099,0.00275
+30,1990-1999,qlike,long_only,interaction,-0.00380,0.00202
+30,1990-1999,qlike,long_only,linear with market vs network without,0.00859,0.00426
+30,1990-1999,qlike,long_short,"market data, linear",0.00120,0.00213
+30,1990-1999,qlike,long_short,"market data, network",0.00280,0.00190
+30,1990-1999,qlike,long_short,"hidden layer, own history",0.00182,0.00123
+30,1990-1999,qlike,long_short,"hidden layer, with market data",0.00342,0.00158
+30,1990-1999,qlike,long_short,interaction,0.00160,0.00138
+30,1990-1999,qlike,long_short,linear with market vs network without,-0.00062,0.00200
+30,1990-1999,qlike,dollar_neutral,"market data, linear",-0.00570,0.00146
+30,1990-1999,qlike,dollar_neutral,"market data, network",-0.00107,0.00161
+30,1990-1999,qlike,dollar_neutral,"hidden layer, own history",0.00040,0.00103
+30,1990-1999,qlike,dollar_neutral,"hidden layer, with market data",0.00503,0.00204
+30,1990-1999,qlike,dollar_neutral,interaction,0.00463,0.00172
+30,1990-1999,qlike,dollar_neutral,linear with market vs network without,-0.00610,0.00178
+30,1990-1999,fz0,long_only,"market data, linear",0.01800,0.00673
+30,1990-1999,fz0,long_only,"market data, network",0.01658,0.00759
+30,1990-1999,fz0,long_only,"hidden layer, own history",0.00874,0.00346
+30,1990-1999,fz0,long_only,"hidden layer, with market data",0.00732,0.00591
+30,1990-1999,fz0,long_only,interaction,-0.00142,0.00464
+30,1990-1999,fz0,long_only,linear with market vs network without,0.00926,0.00667
+30,1990-1999,fz0,long_short,"market data, linear",0.00164,0.00225
+30,1990-1999,fz0,long_short,"market data, network",0.00299,0.00204
+30,1990-1999,fz0,long_short,"hidden layer, own history",0.00276,0.00147
+30,1990-1999,fz0,long_short,"hidden layer, with market data",0.00411,0.00207
+30,1990-1999,fz0,long_short,interaction,0.00135,0.00166
+30,1990-1999,fz0,long_short,linear with market vs network without,-0.00112,0.00219
+30,1990-1999,fz0,dollar_neutral,"market data, linear",-0.00516,0.00154
+30,1990-1999,fz0,dollar_neutral,"market data, network",-0.00014,0.00195
+30,1990-1999,fz0,dollar_neutral,"hidden layer, own history",0.00105,0.00120
+30,1990-1999,fz0,dollar_neutral,"hidden layer, with market data",0.00607,0.00250
+30,1990-1999,fz0,dollar_neutral,interaction,0.00502,0.00190
+30,1990-1999,fz0,dollar_neutral,linear with market vs network without,-0.00621,0.00200
+30,2000-2026,qlike,industries,"market data, linear",0.01154,0.00237
+30,2000-2026,qlike,industries,"market data, network",0.01463,0.00241
+30,2000-2026,qlike,industries,"hidden layer, own history",0.00403,0.00173
+30,2000-2026,qlike,industries,"hidden layer, with market data",0.00711,0.00208
+30,2000-2026,qlike,industries,interaction,0.00308,0.00137
+30,2000-2026,qlike,industries,linear with market vs network without,0.00751,0.00212
+30,2000-2026,qlike,long_only,"market data, linear",0.01251,0.00342
+30,2000-2026,qlike,long_only,"market data, network",0.01134,0.00330
+30,2000-2026,qlike,long_only,"hidden layer, own history",0.00478,0.00258
+30,2000-2026,qlike,long_only,"hidden layer, with market data",0.00360,0.00320
+30,2000-2026,qlike,long_only,interaction,-0.00117,0.00210
+30,2000-2026,qlike,long_only,linear with market vs network without,0.00773,0.00252
+30,2000-2026,qlike,long_short,"market data, linear",0.00123,0.00147
+30,2000-2026,qlike,long_short,"market data, network",0.00375,0.00149
+30,2000-2026,qlike,long_short,"hidden layer, own history",0.00325,0.00119
+30,2000-2026,qlike,long_short,"hidden layer, with market data",0.00577,0.00141
+30,2000-2026,qlike,long_short,interaction,0.00251,0.00102
+30,2000-2026,qlike,long_short,linear with market vs network without,-0.00202,0.00143
+30,2000-2026,qlike,dollar_neutral,"market data, linear",-0.00614,0.00141
+30,2000-2026,qlike,dollar_neutral,"market data, network",-0.00237,0.00145
+30,2000-2026,qlike,dollar_neutral,"hidden layer, own history",0.00187,0.00107
+30,2000-2026,qlike,dollar_neutral,"hidden layer, with market data",0.00565,0.00143
+30,2000-2026,qlike,dollar_neutral,interaction,0.00377,0.00104
+30,2000-2026,qlike,dollar_neutral,linear with market vs network without,-0.00801,0.00162
+30,2000-2026,fz0,long_only,"market data, linear",0.01159,0.00742
+30,2000-2026,fz0,long_only,"market data, network",0.00823,0.00674
+30,2000-2026,fz0,long_only,"hidden layer, own history",0.00162,0.00501
+30,2000-2026,fz0,long_only,"hidden layer, with market data",-0.00175,0.00640
+30,2000-2026,fz0,long_only,interaction,-0.00336,0.00441
+30,2000-2026,fz0,long_only,linear with market vs network without,0.00997,0.00552
+30,2000-2026,fz0,long_short,"market data, linear",0.00164,0.00180
+30,2000-2026,fz0,long_short,"market data, network",0.00339,0.00178
+30,2000-2026,fz0,long_short,"hidden layer, own history",0.00355,0.00144
+30,2000-2026,fz0,long_short,"hidden layer, with market data",0.00531,0.00171
+30,2000-2026,fz0,long_short,interaction,0.00175,0.00117
+30,2000-2026,fz0,long_short,linear with market vs network without,-0.00191,0.00167
+30,2000-2026,fz0,dollar_neutral,"market data, linear",-0.00515,0.00149
+30,2000-2026,fz0,dollar_neutral,"market data, network",-0.00147,0.00164
+30,2000-2026,fz0,dollar_neutral,"hidden layer, own history",0.00183,0.00109
+30,2000-2026,fz0,dollar_neutral,"hidden layer, with market data",0.00550,0.00156
+30,2000-2026,fz0,dollar_neutral,interaction,0.00368,0.00109
+30,2000-2026,fz0,dollar_neutral,linear with market vs network without,-0.00697,0.00174
+49,1990-1999,qlike,industries,"market data, linear",0.00601,0.00226
+49,1990-1999,qlike,industries,"market data, network",0.00899,0.00246
+49,1990-1999,qlike,industries,"hidden layer, own history",0.00272,0.00169
+49,1990-1999,qlike,industries,"hidden layer, with market data",0.00570,0.00226
+49,1990-1999,qlike,industries,interaction,0.00298,0.00129
+49,1990-1999,qlike,industries,linear with market vs network without,0.00328,0.00278
+49,1990-1999,qlike,long_only,"market data, linear",0.01279,0.00345
+49,1990-1999,qlike,long_only,"market data, network",0.01047,0.00365
+49,1990-1999,qlike,long_only,"hidden layer, own history",0.00673,0.00309
+49,1990-1999,qlike,long_only,"hidden layer, with market data",0.00441,0.00401
+49,1990-1999,qlike,long_only,interaction,-0.00232,0.00181
+49,1990-1999,qlike,long_only,linear with market vs network without,0.00606,0.00379
+49,1990-1999,qlike,long_short,"market data, linear",0.00115,0.00138
+49,1990-1999,qlike,long_short,"market data, network",0.00263,0.00142
+49,1990-1999,qlike,long_short,"hidden layer, own history",0.00188,0.00142
+49,1990-1999,qlike,long_short,"hidden layer, with market data",0.00336,0.00176
+49,1990-1999,qlike,long_short,interaction,0.00148,0.00114
+49,1990-1999,qlike,long_short,linear with market vs network without,-0.00073,0.00167
+49,1990-1999,qlike,dollar_neutral,"market data, linear",-0.00421,0.00112
+49,1990-1999,qlike,dollar_neutral,"market data, network",-0.00164,0.00137
+49,1990-1999,qlike,dollar_neutral,"hidden layer, own history",0.00047,0.00110
+49,1990-1999,qlike,dollar_neutral,"hidden layer, with market data",0.00304,0.00156
+49,1990-1999,qlike,dollar_neutral,interaction,0.00257,0.00134
+49,1990-1999,qlike,dollar_neutral,linear with market vs network without,-0.00468,0.00140
+49,1990-1999,fz0,long_only,"market data, linear",0.01259,0.00439
+49,1990-1999,fz0,long_only,"market data, network",0.01656,0.00614
+49,1990-1999,fz0,long_only,"hidden layer, own history",0.00430,0.00495
+49,1990-1999,fz0,long_only,"hidden layer, with market data",0.00827,0.00679
+49,1990-1999,fz0,long_only,interaction,0.00397,0.00380
+49,1990-1999,fz0,long_only,linear with market vs network without,0.00829,0.00579
+49,1990-1999,fz0,long_short,"market data, linear",0.00217,0.00169
+49,1990-1999,fz0,long_short,"market data, network",0.00332,0.00164
+49,1990-1999,fz0,long_short,"hidden layer, own history",0.00209,0.00161
+49,1990-1999,fz0,long_short,"hidden layer, with market data",0.00324,0.00210
+49,1990-1999,fz0,long_short,interaction,0.00115,0.00138
+49,1990-1999,fz0,long_short,linear with market vs network without,0.00008,0.00189
+49,1990-1999,fz0,dollar_neutral,"market data, linear",-0.00349,0.00142
+49,1990-1999,fz0,dollar_neutral,"market data, network",-0.00075,0.00165
+49,1990-1999,fz0,dollar_neutral,"hidden layer, own history",0.00036,0.00130
+49,1990-1999,fz0,dollar_neutral,"hidden layer, with market data",0.00310,0.00183
+49,1990-1999,fz0,dollar_neutral,interaction,0.00274,0.00150
+49,1990-1999,fz0,dollar_neutral,linear with market vs network without,-0.00385,0.00143
+49,2000-2026,qlike,industries,"market data, linear",0.01182,0.00234
+49,2000-2026,qlike,industries,"market data, network",0.01474,0.00247
+49,2000-2026,qlike,industries,"hidden layer, own history",0.00392,0.00136
+49,2000-2026,qlike,industries,"hidden layer, with market data",0.00684,0.00181
+49,2000-2026,qlike,industries,interaction,0.00292,0.00118
+49,2000-2026,qlike,industries,linear with market vs network without,0.00790,0.00191
+49,2000-2026,qlike,long_only,"market data, linear",0.01442,0.00366
+49,2000-2026,qlike,long_only,"market data, network",0.01370,0.00377
+49,2000-2026,qlike,long_only,"hidden layer, own history",0.00595,0.00246
+49,2000-2026,qlike,long_only,"hidden layer, with market data",0.00523,0.00322
+49,2000-2026,qlike,long_only,interaction,-0.00072,0.00199
+49,2000-2026,qlike,long_only,linear with market vs network without,0.00847,0.00243
+49,2000-2026,qlike,long_short,"market data, linear",0.00198,0.00138
+49,2000-2026,qlike,long_short,"market data, network",0.00291,0.00142
+49,2000-2026,qlike,long_short,"hidden layer, own history",0.00345,0.00096
+49,2000-2026,qlike,long_short,"hidden layer, with market data",0.00438,0.00123
+49,2000-2026,qlike,long_short,interaction,0.00093,0.00095
+49,2000-2026,qlike,long_short,linear with market vs network without,-0.00146,0.00121
+49,2000-2026,qlike,dollar_neutral,"market data, linear",-0.00530,0.00136
+49,2000-2026,qlike,dollar_neutral,"market data, network",-0.00341,0.00145
+49,2000-2026,qlike,dollar_neutral,"hidden layer, own history",0.00218,0.00089
+49,2000-2026,qlike,dollar_neutral,"hidden layer, with market data",0.00406,0.00125
+49,2000-2026,qlike,dollar_neutral,interaction,0.00189,0.00103
+49,2000-2026,qlike,dollar_neutral,linear with market vs network without,-0.00747,0.00140
+49,2000-2026,fz0,long_only,"market data, linear",0.01474,0.00774
+49,2000-2026,fz0,long_only,"market data, network",0.01000,0.00789
+49,2000-2026,fz0,long_only,"hidden layer, own history",0.00300,0.00487
+49,2000-2026,fz0,long_only,"hidden layer, with market data",-0.00175,0.00691
+49,2000-2026,fz0,long_only,interaction,-0.00475,0.00454
+49,2000-2026,fz0,long_only,linear with market vs network without,0.01175,0.00551
+49,2000-2026,fz0,long_short,"market data, linear",0.00184,0.00162
+49,2000-2026,fz0,long_short,"market data, network",0.00242,0.00166
+49,2000-2026,fz0,long_short,"hidden layer, own history",0.00316,0.00112
+49,2000-2026,fz0,long_short,"hidden layer, with market data",0.00373,0.00150
+49,2000-2026,fz0,long_short,interaction,0.00058,0.00112
+49,2000-2026,fz0,long_short,linear with market vs network without,-0.00131,0.00142
+49,2000-2026,fz0,dollar_neutral,"market data, linear",-0.00521,0.00137
+49,2000-2026,fz0,dollar_neutral,"market data, network",-0.00278,0.00144
+49,2000-2026,fz0,dollar_neutral,"hidden layer, own history",0.00179,0.00087
+49,2000-2026,fz0,dollar_neutral,"hidden layer, with market data",0.00423,0.00124
+49,2000-2026,fz0,dollar_neutral,interaction,0.00243,0.00100
+49,2000-2026,fz0,dollar_neutral,linear with market vs network without,-0.00701,0.00141

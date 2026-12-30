@@ -1,0 +1,24 @@
+industries,measure,group,model,value,se
+49,correlation on top days,all industries,forecast,0.4935,
+49,correlation on top days,all industries,realized,0.5510,
+49,realized / forecast variance on top days,long_only,own,1.3221,0.0715
+49,realized / forecast variance on top days,long_only,market,1.1196,0.0535
+49,realized / forecast variance on top days,long_only,own_corr,1.1868,0.0649
+49,realized / forecast variance on top days,long_only,market_corr,1.0028,0.0485
+49,realized / forecast variance on top days,long_only,market_only,1.0144,0.0462
+49,"gain over own history, all days",long_only,market,0.0137,0.0038
+49,"gain over own history, all days",long_only,market_only,0.0123,0.0064
+49,realized / forecast variance on top days,long_short,own,1.0840,0.0314
+49,realized / forecast variance on top days,long_short,market,0.9302,0.0251
+49,realized / forecast variance on top days,long_short,own_corr,1.1239,0.0324
+49,realized / forecast variance on top days,long_short,market_corr,0.9649,0.0262
+49,realized / forecast variance on top days,long_short,market_only,0.9846,0.0267
+49,"gain over own history, all days",long_short,market,0.0029,0.0014
+49,"gain over own history, all days",long_short,market_only,0.0025,0.0013
+49,realized / forecast variance on top days,dollar_neutral,own,0.9645,0.0366
+49,realized / forecast variance on top days,dollar_neutral,market,0.8437,0.0336
+49,realized / forecast variance on top days,dollar_neutral,own_corr,1.0679,0.0405
+49,realized / forecast variance on top days,dollar_neutral,market_corr,0.9365,0.0373
+49,realized / forecast variance on top days,dollar_neutral,market_only,0.9417,0.0357
+49,"gain over own history, all days",dollar_neutral,market,-0.0034,0.0015
+49,"gain over own history, all days",dollar_neutral,market_only,-0.0002,0.0002

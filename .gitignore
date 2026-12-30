@@ -1,0 +1,9 @@
+data/
+results/daily/
+__pycache__/
+*.aux
+*.log
+*.nav
+*.out
+*.snm
+*.toc

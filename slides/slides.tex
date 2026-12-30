@@ -1,0 +1,175 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,booktabs,tabularx}
+\usefonttheme{serif}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}{\hfill\small\insertframenumber\hspace{1.2em}\vspace{.8em}}
+\setbeamertemplate{itemize item}{\textbullet}
+\setbeamercolor{structure}{fg=black}
+\setbeamercolor{normal text}{fg=black}
+\setbeamerfont{frametitle}{size=\large,series=\bfseries}
+\setbeamersize{text margin left=1.1cm,text margin right=1.1cm}
+\setbeamertemplate{frametitle}{\vspace{.7em}\hspace{-.15cm}\insertframetitle}
+\newcommand{\source}[1]{\vfill{\footnotesize #1\par}}
+\newcommand{\ind}{\mathbf{1}}
+\begin{document}
+
+\begin{frame}{Does the rest of the market help forecast an industry's volatility?}
+\textit{Philipp Janke}\hfill{\small\href{https://github.com/philippejanke/volatility-forecasting}{github.com/philippejanke/volatility-forecasting}}
+
+\medskip
+GARCH forecasts each industry's volatility from its own past only. I let one small network, shared by all industries, correct that forecast:
+\[
+\widetilde\sigma_{i,t}\;=\;\sigma^{\text{GARCH}}_{i,t}\;\exp f(\,\underbrace{x_{i,t}}_{\text{own history}},\;\underbrace{m_t}_{\text{market average}})
+\]
+Training starts at $f=0$, which is exactly GARCH.
+
+\smallskip
+{\small\renewcommand{\arraystretch}{1.35}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X@{}}
+\multicolumn{2}{@{}l}{\textbf{Setup}}\\
+\midrule
+Data & Daily returns of 49 US industries (Kenneth French library)\\
+Inputs & $x_{i,t}$: seven numbers per industry, such as its recent volatility relative to GARCH. $m_t$: their averages over all industries.\\
+Fitting & Every January, on past data only\\
+Periods & Developed on 1990--1999, evaluated on 2000--August 2026\\
+Comparison & Linear $f$ or network, each with and without $m_t$. This shows whether a gain comes from the data or from the network.\\
+\end{tabularx}}
+\end{frame}
+
+\begin{frame}{From returns to portfolio risk}
+\small\renewcommand{\arraystretch}{1.55}
+\begin{tabularx}{\linewidth}{@{}l>{$\displaystyle}l<{$}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Step & \text{Forecast for day } t & Fitted with\\
+\midrule
+Mean & \mu_{i,t}=c_i+s_i r_{i,t-1},\quad e_{i,t}=r_{i,t}-\mu_{i,t} & Least squares, ten years\\
+GARCH volatility & \sigma_{i,t}^2=\omega_i+(\alpha_i+\gamma_i\ind_{\{e_{i,t-1}<0\}})e_{i,t-1}^2+\beta_i\sigma_{i,t-1}^2 & Student-$t$, per industry\\
+\textbf{Correction} & \widetilde\sigma_{i,t}=\sigma_{i,t}\exp f(x_{i,t},m_t) & Student-$t$, all industries\\
+DCC correlations & Q_t=(1-a-b)\bar R+a\,z_{t-1}z_{t-1}^\top+b\,Q_{t-1} & Gaussian, on $z=e/\widetilde\sigma$\\
+Joint returns & r_t\sim t_\nu(\mu_t,\,\Sigma_t) & Student-$t$, one $\nu$ for all\\
+Portfolio & w^\top r_t\sim t_\nu(w^\top\mu_t,\,w^\top\Sigma_t w) & No fit: exact formula\\
+\bottomrule
+\end{tabularx}
+\source{$\displaystyle\Sigma_{ij,t}=\widetilde\sigma_{i,t}\,\widetilde\sigma_{j,t}\,\frac{Q_{ij,t}}{\sqrt{Q_{ii,t}\,Q_{jj,t}}}$, where the fraction is the forecast correlation of $z_i,z_j$ (and of $r_i,r_j$).}
+\end{frame}
+
+\begin{frame}{Market data help more than the hidden layer}
+\begin{columns}
+\column{.62\linewidth}\includegraphics[width=\linewidth]{gain.pdf}
+\column{.34\linewidth}
+\small A linear model with market data beats a network without it.
+
+\medskip
+Market data add $0.015\pm0.005$ to the network and $0.012\pm0.005$ to the linear model.
+
+\medskip
+The full gain is 0.024. For scale, a perfect volatility forecast would lose about as much if it were 11\% too high or too low every day.
+
+\medskip
+The network beats GARCH in all 49 industries. With 5, 12 or 30 industries, the gain is about the same size.
+\end{columns}
+\source{QLIKE $=\log h+e^2/h$ for variance forecast $h$. Bars: average gain over GARCH, with 95\% intervals.}
+\end{frame}
+
+\begin{frame}{The gain builds up over time}
+\begin{center}\includegraphics[height=.68\textheight]{cumulative.pdf}\end{center}
+\source{Cumulative daily gains over full-history GARCH. The network wins in 23 of 27 years. Refitting GARCH on ten years does not help.}
+\end{frame}
+
+\begin{frame}{In portfolios, market data help when the market drives the risk}
+\begin{columns}
+\column{.62\linewidth}\includegraphics[width=\linewidth]{portfolios.pdf}
+\column{.34\linewidth}
+\small \textbf{Long-only:} the market drives the risk, so knowing about it helps most.
+
+\medskip
+\textbf{Dollar-neutral (hedged):} equal amounts long and short, so most of the market cancels. Here market data make the forecast slightly worse.
+\end{columns}
+\source{100 random portfolios of each kind, scored on the forecast of their own variance. Points: network with market data against the same network without it, day by day, with 95\% intervals.}
+\end{frame}
+
+\begin{frame}{Why market data hurt hedged portfolios}
+On the days when market data raise the volatility forecasts most, the model without them forecasts both volatilities and correlations too low. As a simplified example, take two industries with the same volatility $\sigma$ and correlation $\rho$, and put half of the money in each:
+
+\bigskip
+{\renewcommand{\arraystretch}{1.6}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llll@{}}
+\toprule
+ & Variance & If $\sigma$ is too low & If $\rho$ is too low\\
+\midrule
+Both long & $\frac12\sigma^2(1+\rho)$ & too little risk & too little risk\\
+One long, one short & $\frac12\sigma^2(1-\rho)$ & too little risk & \textbf{too much risk}\\
+\bottomrule
+\end{tabular*}}
+
+\bigskip
+In a hedged portfolio, the two errors mostly cancel out. Once I add market data, the volatilities are about right but the correlations are still too low, so the model expects too much risk.
+\end{frame}
+
+\begin{frame}{Fixing one error at a time}
+\begin{center}\includegraphics[width=.84\linewidth]{turbulent.pdf}\end{center}
+\small For long-only portfolios, each fix helps. For dollar-neutral ones, the risk forecast is about right without any fix. It is too high if I fix only the volatilities, and too low if I fix only the correlations.
+\source{The fifth of days on which market data raise the volatility forecasts most, with 95\% intervals. Volatility is fixed by adding market data, correlation by raising it from 0.49 to 0.55, the actual average on these days.}
+\end{frame}
+
+\begin{frame}{Discussion}
+\begin{itemize}\itemsep6pt
+\item Adding market data helped more than making the model nonlinear.
+\item For hedged portfolios, better volatility forecasts are not enough if the correlations stay too low.
+\item Next, I would use the market data for the correlations too.
+\item I would also like to try other countries, to see if the result is specific to the US.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Appendix: the gain with fewer industries}
+\small\renewcommand{\arraystretch}{1.4}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Own history} & \multicolumn{2}{c}{Own history + market} & Market data add\\
+Industries & Linear & Network & Linear & Network & to the network\\
+\midrule
+5 & 0.007 & 0.015 & 0.015 & \textbf{0.023} (0.004) & 0.008 (0.002)\\
+12 & 0.005 & 0.010 & 0.015 & \textbf{0.023} (0.004) & 0.013 (0.002)\\
+30 & 0.005 & 0.009 & 0.017 & \textbf{0.024} (0.004) & 0.015 (0.002)\\
+49 & 0.006 & 0.010 & 0.017 & \textbf{0.024} (0.004) & 0.015 (0.002)\\
+\bottomrule
+\end{tabular*}
+
+\medskip
+Market data add more when there are more industries. With only 5 broad groups, each one already contains much of the market.
+\source{Average QLIKE gain over full-history GARCH, 2000--August 2026. Standard errors in parentheses. All four sets contain the same stocks, grouped differently.}
+\end{frame}
+
+\begin{frame}{Appendix: network settings}
+\footnotesize\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}X@{}}
+\toprule
+Inputs & Seven per industry: root mean squared surprise over 1, 5, 20 and 60 days relative to GARCH volatility (capped at 5); log volatility minus its training average; average standardized shock over 1 and 5 days. Plus the same seven averaged over industries.\\
+Scaling & Training mean and standard deviation, clipped at $\pm6$\\
+Architecture & 14 inputs, 32 hidden units (SiLU), 1 output; 513 parameters shared by all industries. Linear model: no hidden layer, 15 parameters\\
+Initialization & Output layer at zero; tail parameter at $2.1+e^{1.5}\approx6.6$\\
+Optimizer & AdamW, learning rate 0.003, weight decay 0.01\\
+Training & 1{,}500 steps, each on 256 random days with all their industries\\
+Early stopping & Last 10\% of training days, checked every 50 steps, best version kept\\
+Ensemble & 5 seeds, log corrections averaged\\
+Loss & $f+\frac{k+1}{2}\log\big(1+\frac{(u/e^f)^2}{k-2}\big)+C(k)$, with $u=e/\sigma^{\text{GARCH}}$ and tail parameter $k$\\
+\bottomrule
+\end{tabularx}
+\end{frame}
+
+\begin{frame}{Appendix: Value at Risk and Expected Shortfall}
+\small\renewcommand{\arraystretch}{1.4}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Gain of the network over GARCH fitted on} & VaR breaches\\
+Portfolios & all history & ten years & (target 2.5\%)\\
+\midrule
+Long-only & 0.021 (0.012) & 0.003 (0.010) & 3.2\%\\
+Random long-short & 0.009 (0.002) & 0.009 (0.002) & 2.5\%\\
+Dollar-neutral & 0.002 (0.002) & 0.007 (0.002) & 2.5\%\\
+\bottomrule
+\end{tabular*}
+\source{VaR and ES at 2.5\%, scored together with the FZ0 loss. Average gain with standard errors in parentheses, 49 industries, 2000--August 2026. 100 random portfolios of each kind. Long-only portfolios breach too often because markets fall harder than they rise, while the Student-$t$ is symmetric.}
+\end{frame}
+\end{document}
